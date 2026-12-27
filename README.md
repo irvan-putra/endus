@@ -114,4 +114,6 @@ coverage you did not get. This is not a full audit.
 
 ---
 
+The work on this repository is tracked in its [issues](https://github.com/irvan-putra/endus/issues).
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
