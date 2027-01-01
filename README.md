@@ -118,7 +118,6 @@ The work on this repository is tracked in its [issues](https://github.com/irvan-
 
 ## Roadmap
 
-- [#1 Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/endus/issues/1)
 
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
